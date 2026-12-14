@@ -5,3 +5,6 @@ body{font-family:"Chakra Petch",system-ui,-apple-system,sans-serif}h2,h3{font-fa
 /* Hero refinement: single line on desktop, responsive wrapping on small screens. */
 .hero h1.hero-title{max-width:none;white-space:nowrap;font-size:clamp(38px,4.1vw,54px);letter-spacing:-.045em}
 @media(max-width:900px){.hero h1.hero-title{white-space:normal;font-size:clamp(32px,5.5vw,48px);text-wrap:balance}}
+
+/* About: compact, unboxed capability groups */
+#about .about-grid{grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr);gap:52px;align-items:start}#about .about-copy h2{margin-bottom:18px}#about .about-copy p{max-width:48ch}#about .toolkit-heading{font-size:1rem;margin:0 0 16px;color:var(--navy)}#about .toolkit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 20px}#about .toolkit-group h4{font-size:.72rem;text-transform:uppercase;letter-spacing:.075em;color:var(--blue);margin:0 0 8px;font-weight:700}#about .pill-row{gap:6px}#about .pill-outline{font-size:.72rem;padding:4px 8px;background:#f5f8fc;border-color:#dbe3ec;line-height:1.5;max-width:100%;overflow-wrap:anywhere}@media(max-width:900px){#about .about-grid{grid-template-columns:1fr;gap:22px}}@media(max-width:480px){#about .toolkit-grid{grid-template-columns:1fr;gap:16px}}
