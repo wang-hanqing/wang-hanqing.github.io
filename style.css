@@ -27,3 +27,7 @@ body{font-family:"Chakra Petch",system-ui,-apple-system,sans-serif}h2,h3{font-fa
 /* Figma case study: original presentation-inspired cover and two metrics */
 .cover-figma::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:rgba(36,86,201,.4);pointer-events:none}
 .card-metrics.figma-metrics,.detail-metrics.figma-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Draw Your Mood project */
+.cover-mood::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:rgba(36,86,201,.4);pointer-events:none}
+.mood-architecture{margin:16px 0 22px}.mood-architecture img{display:block;width:100%;height:auto;border-radius:6px}.mood-architecture figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
