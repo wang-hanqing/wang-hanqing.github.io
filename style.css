@@ -120,3 +120,8 @@ body,button{font-family:var(--font-body)!important}body{font-size:var(--type-bod
 .story-metric strong{color:var(--heading-primary)}
 .story-number{color:var(--accent-text)}
 .sidebar-nav a[aria-current]{color:var(--accent-text)}
+
+/* V3.16 section headings and email feedback */
+.portfolio-shell>main>.block>.block-inner>h2{font-size:clamp(1.65rem,2.25vw,1.875rem);font-weight:700}
+.story-title strong{font-size:clamp(1.35rem,1.85vw,1.55rem)}
+.email-copy{position:relative}.email-copy-status{position:absolute;top:calc(100% + 9px);left:0;z-index:10;white-space:nowrap;background:#16325c;color:white;border-radius:5px;padding:5px 9px;font-size:.75rem;line-height:1.4;pointer-events:none}.email-copy-status:empty{display:none}
