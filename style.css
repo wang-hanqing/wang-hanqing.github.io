@@ -71,3 +71,6 @@ body{font-family:"Chakra Petch",system-ui,-apple-system,sans-serif}h2,h3{font-fa
 
 /* V3.10 community photography */
 .community-compact-grid{gap:28px}.community-compact{display:flex;flex-direction:column;gap:15px;padding:0 0 24px}.community-photo-wrap{width:100%}.community-photo{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;object-position:center;background:#eef2f7;border-radius:8px}.community-photo[hidden],.community-icon[hidden]{display:none!important}.community-copy{width:100%}.community-photo-wrap:has(.community-photo[hidden]){width:auto}.community-compact:last-child{padding-bottom:0}
+
+/* V3.11 concise employer identity and community thumbnails */
+.employer-card,.employer-card.detail-trigger{min-height:125px;gap:10px}.employer-name{font-size:1.03rem}.community-compact-grid{gap:16px}.community-compact{display:grid;grid-template-columns: minmax(92px,150px) minmax(0,1fr);align-items:start;gap:20px;padding:12px 0 18px}.community-photo-wrap{width:100%}.community-photo{width:100%;aspect-ratio:16/10;object-fit:contain;background:transparent;border-radius:5px}.community-copy{min-width:0}.community-compact:last-child{padding-bottom:0}@media(max-width:520px){.community-compact{grid-template-columns:100px minmax(0,1fr);gap:12px}.employer-card,.employer-card.detail-trigger{min-height:0}}
