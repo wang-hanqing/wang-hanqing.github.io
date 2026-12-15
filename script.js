@@ -1,10 +1,6 @@
 document.querySelectorAll('.filters button').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;document.querySelectorAll('.project').forEach(card=>{card.hidden=filter!=='all'&&!card.dataset.categories.split(',').includes(filter);if(!card.hidden)count++});document.getElementById('count').textContent=count+' project'+(count===1?'':'s')}));
-/* Native dialogs provide focus trapping and Escape dismissal. */
-document.querySelectorAll('.detail-trigger').forEach(trigger=>{
- const dialog=document.getElementById(trigger.getAttribute('aria-controls'));
- if(!dialog)return;
- trigger.addEventListener('click',()=>{dialog.showModal();dialog.scrollTop=0;});
- dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
- dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();});
- dialog.addEventListener('close',()=>trigger.focus({preventScroll:true}));
-});
+const activeTriggers=new WeakMap();
+document.querySelectorAll('.detail-trigger').forEach(trigger=>{const dialog=document.getElementById(trigger.getAttribute('aria-controls'));if(!dialog)return;trigger.addEventListener('click',()=>{activeTriggers.set(dialog,trigger);dialog.showModal();dialog.scrollTop=0;const n=trigger.dataset.signature;if(n!==undefined){const target=dialog.querySelectorAll('.signature-project')[Number(n)];if(target)dialog.scrollTop=target.offsetTop-dialog.querySelector('.dialog-header').offsetHeight-12;}})});
+document.querySelectorAll('.project-dialog').forEach(dialog=>{dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()});dialog.addEventListener('close',()=>activeTriggers.get(dialog)?.focus({preventScroll:true}))});
+const skills=["Commercial strategy · E-commerce · Omnichannel operations · Enterprise systems","Product strategy · Consumer analytics · Product operating models · Delivery","SQL · Data engineering · Statistical modeling · ML · Decision support"];document.querySelectorAll('.phase-head').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.phase-head').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('phase-skills').textContent=skills[Number(b.dataset.phase)]}));
+const toggle=document.getElementById('library-toggle'),library=document.getElementById('project-library');toggle.addEventListener('click',()=>{library.hidden=!library.hidden;toggle.setAttribute('aria-expanded',String(!library.hidden));toggle.textContent=library.hidden?'View all 10 projects ↓':'Show fewer projects ↑';});
