@@ -23,3 +23,7 @@ body{font-family:"Chakra Petch",system-ui,-apple-system,sans-serif}h2,h3{font-fa
 /* CollegeFit artwork and evidence */
 .cover-collegefit::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:rgba(36,86,201,.4);pointer-events:none}
 .collegefit-shot{margin:16px 0 22px}.collegefit-shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}.collegefit-shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+
+/* Figma case study: original presentation-inspired cover and two metrics */
+.cover-figma::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:rgba(36,86,201,.4);pointer-events:none}
+.card-metrics.figma-metrics,.detail-metrics.figma-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
