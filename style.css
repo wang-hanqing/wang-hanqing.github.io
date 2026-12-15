@@ -34,3 +34,7 @@ body{font-family:"Chakra Petch",system-ui,-apple-system,sans-serif}h2,h3{font-fa
 
 /* Reddit project cover */
 .cover-reddit::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:rgba(36,86,201,.4);pointer-events:none}
+
+/* Kitchen and PopFlow case studies */
+.cover-kitchen::after,.cover-popflow::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:rgba(36,86,201,.4);pointer-events:none}
+.portfolio-evidence{margin:16px 0 22px}.portfolio-evidence img{display:block;width:100%;height:auto;border-radius:6px}.portfolio-evidence figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
