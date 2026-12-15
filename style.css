@@ -106,3 +106,17 @@ body,button{font-family:var(--font-body)!important}body{font-size:var(--type-bod
 .community-compact-grid{margin-top:30px;gap:20px}.community-compact{gap:24px;padding:16px 0 22px}
 @media(max-width:900px){:root{--space-section:88px;--space-chapter:44px;--space-card:16px}.portfolio-shell{gap:48px}.portfolio-sidebar{padding-top:48px}.portfolio-shell>main{padding-top:8px}.sidebar-intro{max-width:60ch}.mission-group{margin-top:30px}.sidebar-nav{margin-top:28px;gap:16px}.story-timeline{margin-top:32px}}
 @media(max-width:520px){:root{--space-section:72px;--space-chapter:36px;--space-card:14px}.portfolio-shell{padding-inline:22px;gap:40px}.story-body{padding-left:36px;gap:14px}.story-chapter summary{gap:8px}.story-metrics{gap:8px}.featured-grid{gap:34px;margin-top:28px}.featured-original{gap:15px}.support-v3.detail-trigger,.employer-card,.employer-card.detail-trigger{padding:16px}.community-compact{gap:12px}}
+
+/* V3.14 section hierarchy and restrained semantic color */
+:root{--heading-primary:#16325c;--heading-secondary:#244a78;--accent-text:#2456c9;--body-text:#46596f}
+.portfolio-shell>main>.block>.block-inner>h2{font-family:var(--font-display)!important;font-size:var(--type-section);font-weight:700;letter-spacing:-.025em;line-height:1.2;color:var(--heading-primary);margin:0 0 12px}
+.journey-subtitle{font-family:var(--font-display);font-size:clamp(1.15rem,1.9vw,1.4rem);font-weight:500;line-height:1.35;color:var(--heading-secondary);margin:0}
+.portfolio-sidebar .identity-name{color:var(--heading-primary)}
+.portfolio-sidebar h1{color:var(--heading-secondary)}
+.identity-field,.story-company,.employer-link,.community-links a{color:var(--accent-text)}
+.sidebar-intro,.story-description,.journey-background-copy{color:var(--body-text)}
+.story-title strong{color:var(--heading-secondary)}
+.story-title small{color:var(--body-text);font-weight:500}
+.story-metric strong{color:var(--heading-primary)}
+.story-number{color:var(--accent-text)}
+.sidebar-nav a[aria-current]{color:var(--accent-text)}
