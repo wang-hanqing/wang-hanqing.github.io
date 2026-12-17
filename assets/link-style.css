@@ -1,13 +1,29 @@
-/* Shared link treatment across the portfolio. Text links use color/weight and retain keyboard focus. */
+/* Auxiliary text links: one consistent light-weight treatment throughout the portfolio. */
 a:any-link, a:any-link:hover, a:any-link:active, a:any-link:focus-visible {
   text-decoration: none !important;
 }
+a:any-link:not(.name,.v4-name,.skip,.v4-case-link,.v4-index-link) {
+  font-family: Inter, system-ui, sans-serif !important;
+  font-size: .875rem !important;
+  font-weight: 500 !important;
+  color: #536478 !important;
+}
+a:any-link:not(.name,.v4-name,.skip,.v4-case-link,.v4-index-link):hover {
+  color: #16325c !important;
+}
+a.project-link:any-link, a.project-link.primary:any-link {
+  background: transparent !important;
+  border-color: transparent !important;
+  border-width: 0 !important;
+  padding-inline: 0 !important;
+}
+#thoughts .thought-action { font-family: Inter, system-ui, sans-serif; font-size: .875rem; font-weight: 500; color: #536478; }
+#thoughts .thought-trigger:hover .thought-action { color: #16325c; text-decoration: none; }
 a:any-link:focus-visible {
   outline: 3px solid #345f8a;
   outline-offset: 3px;
 }
-main > a:any-link, .rock-links a:any-link, .related a:any-link { font-weight: 600; }
-main > a:any-link:hover, .rock-links a:any-link:hover, .related a:any-link:hover { color: #16325c; }
 @media (forced-colors: active) {
+  a:any-link:not(.name,.v4-name,.skip,.v4-case-link,.v4-index-link) { color: LinkText !important; }
   a:any-link:focus-visible { outline: 3px solid Highlight; }
 }
