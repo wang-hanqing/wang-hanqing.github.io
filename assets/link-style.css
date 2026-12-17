@@ -1,0 +1,13 @@
+/* Shared link treatment across the portfolio. Text links use color/weight and retain keyboard focus. */
+a:any-link, a:any-link:hover, a:any-link:active, a:any-link:focus-visible {
+  text-decoration: none !important;
+}
+a:any-link:focus-visible {
+  outline: 3px solid #345f8a;
+  outline-offset: 3px;
+}
+main > a:any-link, .rock-links a:any-link, .related a:any-link { font-weight: 600; }
+main > a:any-link:hover, .rock-links a:any-link:hover, .related a:any-link:hover { color: #16325c; }
+@media (forced-colors: active) {
+  a:any-link:focus-visible { outline: 3px solid Highlight; }
+}
