@@ -88,6 +88,28 @@ a:focus-visible{outline:3px solid #16325c;outline-offset:3px;border-radius:2px}
 .theme-card .card-bottom .preview-note{margin-top:0!important;font-size:.84rem!important;line-height:1.55}
 @media(max-width:720px){.theme-card .cover{flex:none}.theme-card .project-link{margin-top:0}.theme-card .card-bottom{margin-top:12px}.theme-card{padding-bottom:20px}}
 
+
+/* Compact role hierarchy; keep the original image framing and align unboxed links. */
+.theme-card .cover{flex:0 0 auto;margin-bottom:16px}
+.theme-card .cover:not(.college){background:transparent}
+.theme-card .project-link,.teaching-link{font-family:var(--body);font-size:.84rem;font-weight:550;color:#536478;background:transparent;padding:0;min-height:44px;border-radius:4px;text-decoration:none}
+.theme-card .project-link:hover,.teaching-link:hover{background:transparent;color:var(--navy)}
+.teaching-details{margin-top:16px}
+.teaching-role{width:100%}
+.teaching-role h4{margin:0 0 8px;font-size:1.12rem;font-weight:700;line-height:1.3}
+.tutoring-skills{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.tutoring-skill{display:inline-flex;align-items:center;gap:6px;font-size:.95rem;font-weight:600;color:var(--ink)}
+.tutoring-skill svg{color:var(--blue);flex:none}
+.teaching-role+.teaching-role{margin-top:18px}
+.teaching-details .course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.teaching-details .course-grid li{display:block;min-width:0;margin:0;padding:10px 12px;background:#fff;border-radius:5px;font-size:.84rem;line-height:1.45;overflow-wrap:anywhere}
+.course-grid strong{display:block;margin-bottom:3px;color:var(--blue);font-size:.8rem;font-weight:650}
+.learning-support h5{font-family:var(--display);font-size:1.08rem;font-weight:700;line-height:1.3;color:var(--navy);margin:0 0 8px}
+.learning-support ul{font-size:.95rem;line-height:1.55;margin-top:0}
+.learning-support li+li{margin-top:6px}
+@media(max-width:420px){.teaching-details .course-grid{grid-template-columns:1fr}.tutoring-skills{gap:8px 14px}}
+@media(forced-colors:active){.teaching-details .course-grid li{border:1px solid CanvasText}.theme-card .project-link,.teaching-link{color:LinkText}}
+
 </style>
 </head>
 <body><a class="skip" href="#content">Skip to content</a><div class="shell">
@@ -97,7 +119,26 @@ a:focus-visible{outline:3px solid #16325c;outline-offset:3px;border-radius:2px}
 <section class="group" aria-labelledby="design"><h2 id="design">Accessible Learning Experiences</h2>
 <div class="theme-pair">
 <article class="theme-card" aria-labelledby="codecompass-title"><p class="context">Accessibility · AI-assisted coding</p><h3 id="codecompass-title">CodeCompass</h3><p>A proposed context-aware guidance experience that helps screen-reader users navigate coding tools, recover context and learn with greater independence.</p><p class="proof">1st Place · Microsoft Product Vision Pitch</p><div class="cover"><img src="assets/codecompass/cover.webp" alt="Illustration of a developer wearing headphones while working at a computer." ></div><a class="project-link" href="case-codecompass.html">Explore CodeCompass case study <span aria-hidden="true">↗</span></a></article>
-<article class="theme-card practice-card" aria-labelledby="tutoring-title"><p class="context">Columbia University · Peer learning &amp; accessible computing</p><h3 id="tutoring-title">Teaching &amp; Tutoring</h3><p>Supported students in learning analytics and scientific computing, including a learner with a visual impairment who uses the NVDA screen reader.</p><div class="teaching-details"><h4>Tutoring</h4><p>Tableau and Advanced Excel learning support.</p><a class="teaching-link" href="https://www.instagram.com/p/DVO6kiIkcEW/?img_index=4">Tutor announcement (Instagram) <span aria-hidden="true">↗</span></a><h4>Lab Assistant</h4><ul class="course-list"><li><strong>CLMTG5045</strong> Computing and Research Methods for Climate Data Science</li><li><strong>CLMT5403</strong> Machine Learning for Climate Science and Environmental Sustainability</li></ul><h4>Accessible learning support</h4><ul><li>Piloted a terminal-first VS Code and NVDA workflow to reduce switching between editor and terminal panels.</li><li>Tested screen-reader-friendly DataFrame output with labeled rows and columns.</li><li>Developed suggestions for code and output labels and Python syntax references to make learning materials easier to follow by ear.</li></ul></div><div class="card-bottom"><a class="teaching-link" href="https://github.com/wang-hanqing/accessible_learning_support">Accessible learning resources (GitHub) <span aria-hidden="true">↗</span></a></div></article>
+<article class="theme-card practice-card" aria-labelledby="tutoring-title"><p class="context">Columbia University · Peer learning &amp; accessible computing</p><h3 id="tutoring-title">Teaching &amp; Tutoring</h3><p>Supported students in learning analytics and scientific computing, including a learner with a visual impairment who uses the NVDA screen reader.</p><div class="teaching-details">
+<section class="teaching-role" aria-labelledby="tutor-role">
+<h4 id="tutor-role">Tutoring</h4>
+<div class="tutoring-skills" aria-label="Learning support in Tableau and Advanced Excel">
+<span class="tutoring-skill"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19V5M4 19h16M8 15v-4M12 15V7M16 15v-6M20 15V4"/></svg>Tableau</span>
+<span class="tutoring-skill"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16"/></svg>Advanced Excel</span>
+</div>
+<a class="teaching-link" href="https://www.instagram.com/p/DVO6kiIkcEW/?img_index=4">Tutor announcement (Instagram) <span aria-hidden="true">↗</span></a>
+</section>
+<section class="teaching-role lab-role" aria-labelledby="lab-role">
+<h4 id="lab-role">Lab Assistant</h4>
+<ul class="course-list course-grid" aria-label="Courses supported">
+<li><strong>CLMTG5045</strong> Computing and Research Methods for Climate Data Science</li>
+<li><strong>CLMT5403</strong> Machine Learning for Climate Science and Environmental Sustainability</li>
+</ul>
+<div class="learning-support" aria-labelledby="learning-support-title">
+<h5 id="learning-support-title">Accessible Learning Support</h5>
+<ul><li>Piloted a terminal-first VS Code and NVDA workflow to reduce switching between editor and terminal panels.</li><li>Tested screen-reader-friendly DataFrame output with labeled rows and columns.</li><li>Developed suggestions for code and output labels and Python syntax references to make learning materials easier to follow by ear.</li></ul>
+</div>
+</section></div><div class="card-bottom"><a class="teaching-link" href="https://github.com/wang-hanqing/accessible_learning_support">Accessible learning resources (GitHub) <span aria-hidden="true">↗</span></a></div></article>
 </div></section>
 <section class="group" aria-labelledby="education"><h2 id="education">Educational Access &amp; Student Support</h2>
 <div class="theme-pair">
