@@ -36,7 +36,12 @@ main:has(> .rock-hero) > a:first-child, main:has(> .hero > a[href="index.html#pr
 main:has(> .rock-hero) > a:first-child { margin-bottom: 30px; }
 main:has(> .hero > a[href="index.html#projects"]) > .hero > .eyebrow { margin-top: 30px !important; }
 :is(main:has(> .rock-hero),main:has(> .hero > a[href="index.html#projects"])) :is(.rock-hero,.hero) .lede { font-size: 1rem; line-height: 1.65; }
-:is(main:has(> .rock-hero),main:has(> .hero > a[href="index.html#projects"])) :is(h2 + .rock-roles,h2 + p + .rock-roles,h2 + .role-grid,h2 + p + .role-grid) > article {
+:is(main:has(> .rock-hero),main:has(> .hero > a[href="index.html#projects"])) > section:has(> :is(.rock-roles,.role-grid)):not(section:has(> :is(.rock-roles,.role-grid)) ~ section) > :is(.rock-roles,.role-grid) > article {
   background: #fff; border: 1px solid #91aecb; border-radius: 12px; padding: 18px 20px;
 }
 
+
+/* Preserve legible white labels in the Capstone chevrons despite global text-link defaults. */
+nav.cap-guide li a:any-link { color: #fff !important; font-weight: 650 !important; font-size: .95rem !important; }
+@media(max-width:650px){nav.cap-guide li a:any-link{font-size:.85rem!important;}}
+@media(forced-colors:active){nav.cap-guide li a:any-link { color: LinkText!important; background: Canvas!important; clip-path:none!important; border:1px solid LinkText; }}
