@@ -5,7 +5,7 @@ a:any-link, a:any-link:hover, a:any-link:active, a:any-link:focus-visible {
 a:any-link:not(.name,.v4-name,.skip,.v4-case-link,.v4-index-link) {
   font-family: Inter, system-ui, sans-serif !important;
   font-size: .875rem !important;
-  font-weight: 500 !important;
+  font-weight: 400 !important;
   color: #536478 !important;
 }
 a:any-link:not(.name,.v4-name,.skip,.v4-case-link,.v4-index-link):hover {
@@ -31,7 +31,7 @@ a:any-link:focus-visible {
 /* Shared project detail page refinements; not applied to the homepage or learning landing page. */
 :is(main:has(> .rock-hero),main:has(> .hero > a[href="index.html#projects"])) { padding-top: 24px; }
 main:has(> .rock-hero) > a:first-child, main:has(> .hero > a[href="index.html#projects"]) > .hero > a:first-child {
-  display: block; width: fit-content; font-size: .8rem !important; font-weight: 650 !important;
+  display: block; width: fit-content; font-size: .8rem !important; font-weight: 400 !important;
 }
 main:has(> .rock-hero) > a:first-child { margin-bottom: 30px; }
 main:has(> .hero > a[href="index.html#projects"]) > .hero > .eyebrow { margin-top: 30px !important; }
@@ -45,3 +45,12 @@ main:has(> .hero > a[href="index.html#projects"]) > .hero > .eyebrow { margin-to
 nav.cap-guide li a:any-link { color: #fff !important; font-weight: 650 !important; font-size: .95rem !important; }
 @media(max-width:650px){nav.cap-guide li a:any-link{font-size:.85rem!important;}}
 @media(forced-colors:active){nav.cap-guide li a:any-link { color: LinkText!important; background: Canvas!important; clip-path:none!important; border:1px solid LinkText; }}
+
+/* Return and related-work links use regular weight across all project pages, including after lens URLs are rewritten. */
+body main > a:first-child:any-link,
+body main > .hero > a:first-child:any-link,
+body main .related a:any-link,
+body a.archive-back:any-link,
+body footer a[href*="index.html"][href$="#projects"]:any-link {
+  font-weight: 400 !important;
+}
