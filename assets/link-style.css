@@ -27,3 +27,16 @@ a:any-link:focus-visible {
   a:any-link:not(.name,.v4-name,.skip,.v4-case-link,.v4-index-link) { color: LinkText !important; }
   a:any-link:focus-visible { outline: 3px solid Highlight; }
 }
+
+/* Shared project detail page refinements; not applied to the homepage or learning landing page. */
+:is(main:has(> .rock-hero),main:has(> .hero > a[href="index.html#projects"])) { padding-top: 24px; }
+main:has(> .rock-hero) > a:first-child, main:has(> .hero > a[href="index.html#projects"]) > .hero > a:first-child {
+  display: block; width: fit-content; font-size: .8rem !important; font-weight: 650 !important;
+}
+main:has(> .rock-hero) > a:first-child { margin-bottom: 30px; }
+main:has(> .hero > a[href="index.html#projects"]) > .hero > .eyebrow { margin-top: 30px !important; }
+:is(main:has(> .rock-hero),main:has(> .hero > a[href="index.html#projects"])) :is(.rock-hero,.hero) .lede { font-size: 1rem; line-height: 1.65; }
+:is(main:has(> .rock-hero),main:has(> .hero > a[href="index.html#projects"])) :is(h2 + .rock-roles,h2 + p + .rock-roles,h2 + .role-grid,h2 + p + .role-grid) > article {
+  background: #fff; border: 1px solid #91aecb; border-radius: 12px; padding: 18px 20px;
+}
+
