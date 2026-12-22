@@ -113,20 +113,46 @@ a:focus-visible{outline:3px solid #16325c;outline-offset:3px;border-radius:2px}
 .lab-skills{margin-bottom:12px;min-height:28px}.lab-role .learning-support h5{margin-top:0}.teaching-details .lab-role .course-grid{margin:14px 0 0;gap:8px}.teaching-details .lab-role .course-grid li{font-size:.75rem;line-height:1.4;padding:6px 8px}.teaching-details .lab-role .course-grid strong{font-size:.75rem}.next-steps .questions p{color:#46596f;font-weight:400}
 </style>
 <link rel="stylesheet" href="assets/link-style.css?v=1">
-</head>
+<style>
+/* Learning as a thematic narrative, not a duplicate project index. */
+.hero{padding:32px 0 36px}
+.hero h1{font-size:clamp(2.15rem,4.5vw,3.25rem);line-height:1.12;margin-bottom:16px}
+.hero .lede{font:400 18px/1.6 Inter,sans-serif;color:#334155;letter-spacing:0;max-width:76ch}
+.group{padding:24px 0 38px}
+.group h2,.next-steps h2{font:700 28px/1.25 "Chakra Petch",Inter,sans-serif;color:#16325c;margin:0 0 22px}
+.theme-pair{gap:clamp(24px,4vw,48px);align-items:stretch}
+.theme-card{padding-block:18px 20px}
+.theme-card .context{font:600 12px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#64748b;margin-bottom:6px}
+.theme-card h3{font:700 22px/1.3 "Chakra Petch",Inter,sans-serif;color:#16325c;margin-bottom:10px}
+.theme-card p:not(.context){font:400 16px/1.6 Inter,sans-serif;color:#334155}
+.practice-card{background:#f1f5f9;border-radius:6px}
+.teaching-details h4,.practice-details h4,.learning-support h5{font:600 16px/1.4 Inter,sans-serif;color:#16325c;margin:0 0 5px}
+.teaching-details,.practice-details{margin-top:16px}
+.teaching-role+.teaching-role,.practice-details h4:not(:first-child){margin-top:14px}
+.theme-card .proof{font:600 14px/1.5 Inter,sans-serif!important;color:#9c4521!important}
+.theme-card .cover{width:100%;max-width:380px;aspect-ratio:16/9;margin:14px auto 12px;flex:0 0 auto;border-radius:6px}
+.theme-card .cover img{width:100%;height:100%;padding:0;object-fit:contain}
+.theme-card .cover.college{max-width:420px}
+.theme-card .project-link,.teaching-link{font:600 14px/1.5 Inter,sans-serif;color:#536478}
+.theme-card .project-link:hover,.teaching-link:hover{text-decoration:underline!important;text-underline-offset:3px}
+.theme-card .preview-note{font-size:13px!important;color:#64748b!important;margin-top:12px}
+.next-steps{background:#f1f5f9;margin-top:4px;margin-bottom:30px;padding:26px clamp(18px,3vw,30px)}
+.next-steps .questions p{font:400 16px/1.6 Inter,sans-serif;color:#334155;max-width:none}
+@media(max-width:720px){.hero{padding:24px 0 28px}.hero h1{font-size:clamp(2rem,7vw,2.65rem)}.hero .lede{font-size:16px}.group{padding:18px 0 28px}.group h2,.next-steps h2{font-size:24px}.theme-pair{gap:16px}.theme-card .cover{margin-inline:0}.next-steps .questions{gap:14px}}
+</style></head>
 <body><a class="skip" href="#content">Skip to content</a><div class="shell">
 <header class="header"><a class="name" href="index.html" aria-label="Hanqing Wang — full portfolio">HW</a><nav aria-label="Main navigation"><a href="index.html">Full Portfolio</a><span class="current-page" aria-current="page">Learning &amp; Accessibility</span><a href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></nav></header>
 <main id="content" tabindex="-1">
-<div class="hero"><a class="back" href="index.html?lens=learning#projects"><span aria-hidden="true">← </span>Back to full portfolio</a><h1>Learning &amp; Accessibility</h1><p class="lede">Exploring how data, technology, and human-centered design can improve learning experiences and strengthen the systems that support learners.</p></div>
+<div class="hero"><h1>Learning &amp; Accessibility</h1><p class="lede">My teaching and youth education experiences shape how I use data, technology, and human-centered design to improve educational access and support independent learning.</p></div>
 <section class="group" aria-labelledby="design"><h2 id="design">Accessible Learning Experiences</h2>
 <div class="theme-pair">
-<article class="theme-card practice-card" aria-labelledby="tutoring-title"><p class="context">Columbia University · Peer learning &amp; accessible computing</p><h3 id="tutoring-title">Teaching &amp; Tutoring</h3><p>Supported students in learning analytics and scientific computing, including a learner with a visual impairment who uses the NVDA screen reader.</p><div class="teaching-details">
+<article class="theme-card practice-card" aria-labelledby="tutoring-title"><p class="context">Columbia University</p><h3 id="tutoring-title">Teaching &amp; Tutoring</h3><p>Supported graduate students in analytics and scientific computing, including a learner who uses the NVDA screen reader.</p><div class="teaching-details">
 <section class="teaching-role" aria-labelledby="tutor-role">
 <h4 id="tutor-role">Student Tutor</h4>
 <div class="tutoring-skills" aria-label="Learning support in Tableau and Advanced Excel">
 <span class="tutoring-skill"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19V5M4 19h16M8 15v-4M12 15V7M16 15v-6M20 15V4"/></svg>Tableau</span>
 <span class="tutoring-skill"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16"/></svg>Advanced Excel</span>
-<a class="teaching-link tutor-announcement" href="https://www.instagram.com/p/DVO6kiIkcEW/?img_index=4" aria-label="Link to tutor announcement on Instagram">Link <span aria-hidden="true">↗</span></a>
+
 </div>
 </section>
 <section class="teaching-role lab-role" aria-labelledby="lab-role">
@@ -137,20 +163,17 @@ a:focus-visible{outline:3px solid #16325c;outline-offset:3px;border-radius:2px}
 </div>
 <div class="learning-support" aria-labelledby="learning-support-title">
 <h5 id="learning-support-title">Accessible Learning Support</h5>
-<ul><li>Piloted a terminal-first VS Code and NVDA workflow to reduce switching between editor and terminal panels.</li><li>Tested screen-reader-friendly DataFrame output with labeled rows and columns.</li><li>Developed suggestions for code and output labels and Python syntax references to make learning materials easier to follow by ear.</li></ul>
+<p>Tested terminal-first VS Code workflows and labeled DataFrame output with NVDA, and suggested sequential coding guidance.</p>
 </div>
-<ul class="course-list course-grid" aria-label="Courses supported">
-<li><strong>CLMT5045</strong> Computing and Research Methods for Climate Data Science</li>
-<li><strong>CLMT5403</strong> Machine Learning for Climate Science and Environmental Sustainability</li>
-</ul>
-</section></div><div class="card-bottom" style="display:flex;flex-wrap:wrap;gap:0 16px"><a class="project-link" href="case-tutoring.html">Explore Teaching &amp; Tutoring <span aria-hidden="true">↗</span></a><a class="teaching-link" href="https://github.com/wang-hanqing/accessible_learning_support">Learning resources (GitHub) <span aria-hidden="true">↗</span></a></div></article>
-<article class="theme-card" aria-labelledby="codecompass-title"><p class="context">Accessibility · AI-assisted coding</p><h3 id="codecompass-title">CodeCompass</h3><p>A proposed context-aware guidance experience that helps screen-reader users navigate coding tools, recover context and learn with greater independence.</p><p class="proof">1st Place · Microsoft Product Vision Pitch</p><div class="cover"><img src="assets/codecompass/cover.webp" alt="Illustration of a developer wearing headphones while working at a computer." ></div><a class="project-link" href="case-codecompass.html">Explore CodeCompass case study <span aria-hidden="true">↗</span></a></article>
+
+</section></div><div class="card-bottom" style="display:flex;flex-wrap:wrap;gap:0 16px"><a class="project-link" href="case-tutoring.html">Explore Teaching &amp; Tutoring <span aria-hidden="true">→</span></a><a class="teaching-link" href="https://github.com/wang-hanqing/accessible_learning_support">Learning resources (GitHub) <span aria-hidden="true">↗</span></a></div></article>
+<article class="theme-card" aria-labelledby="codecompass-title"><p class="context">Accessibility · AI-assisted coding</p><h3 id="codecompass-title">CodeCompass</h3><p>These accessibility observations inspired CodeCompass, a proposed AI-assisted coding experience that helps screen-reader users recover context, navigate tasks, and learn independently.</p><p class="proof">1st Place · Microsoft Product Vision Pitch</p><div class="cover"><img src="assets/codecompass/cover.webp" alt="Illustration of a developer wearing headphones while working at a computer." ></div><a class="project-link" href="case-codecompass.html">Explore CodeCompass case study <span aria-hidden="true">→</span></a></article>
 </div></section>
 <section class="group" aria-labelledby="education"><h2 id="education">Educational Access &amp; Student Support</h2>
 <div class="theme-pair">
-<article class="theme-card practice-card" aria-labelledby="irc-title"><p class="context">Youth education · Monitoring &amp; evaluation</p><h3 id="irc-title">International Rescue Committee</h3><p>Supported newcomer youth in preparing for college and careers, while improving how program teams organize and use student assessment information.</p><div class="practice-details"><h4>College &amp; career readiness</h4><ul><li>Supported sessions on college exploration, applications, financial aid and career preparation.</li><li>Provided one-on-one guidance on college and job preparation.</li></ul><h4>Monitoring &amp; evaluation</h4><ul><li>Supported student assessments, attendance tracking, and pre/post assessment matching.</li><li>Identified data inconsistencies and proposed standardized student identifiers and reporting workflows.</li></ul></div><p class="preview-note">Monitoring &amp; Evaluation Intern · Youth Education, New York · Summer–Fall 2026</p><div class="card-bottom"><a class="project-link" href="case-irc.html">Explore IRC case study <span aria-hidden="true">↗</span></a></div></article>
-<article class="theme-card" aria-labelledby="collegefit-title"><p class="context">Educational access · Decision support</p><h3 id="collegefit-title">CollegeFit</h3><p>An independent product helping newcomer students explore colleges through academic, financial and social fit, and turn uncertainty into actionable next steps.</p><p class="proof">2,989 colleges · Independent product</p><div class="cover college"><img src="assets/collegefit/web-explore.webp" alt="CollegeFit interface showing college exploration by type and student priorities."></div><a class="project-link" href="case-collegefit.html">Explore CollegeFit case study <span aria-hidden="true">↗</span></a></article>
+<article class="theme-card practice-card" aria-labelledby="irc-title"><p class="context">Youth education · Monitoring &amp; evaluation</p><h3 id="irc-title">International Rescue Committee</h3><p>Supported newcomer youth in navigating college and career decisions, while strengthening program assessment practices.</p><div class="practice-details"><h4>College &amp; career readiness</h4><p>Supported college and career readiness workshops and provided one-on-one guidance on applications and job preparation.</p><h4>Monitoring &amp; evaluation</h4><p>Supported attendance tracking and pre/post assessment matching, and proposed standardizing student identifiers and reporting workflows.</p></div><p class="preview-note">Monitoring &amp; Evaluation Intern · Youth Education, New York · Summer–Fall 2026</p><div class="card-bottom"><a class="project-link" href="case-irc.html">Explore IRC case study <span aria-hidden="true">→</span></a></div></article>
+<article class="theme-card" aria-labelledby="collegefit-title"><p class="context">Educational access · Decision support</p><h3 id="collegefit-title">CollegeFit</h3><p>Working with newcomer youth inspired CollegeFit, an independent product that helps students explore colleges through academic, financial, and social fit and identify their next steps.</p><p class="proof">2,989 colleges · Independent product</p><div class="cover college"><img src="assets/collegefit/web-explore.webp" alt="CollegeFit interface showing college exploration by type and student priorities."></div><a class="project-link" href="case-collegefit.html">Explore CollegeFit case study <span aria-hidden="true">→</span></a></article>
 </div></section>
-<section class="explore next-steps" aria-labelledby="questions"><div class="next-heading"><span class="next-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 24 24 6M13 6h11v11"/><path d="M6 14v10h10" opacity=".5"/></svg></span><div><h2 id="questions">What I'm Exploring Next</h2></div></div><div class="questions"><p>How can AI-assisted tools support independent learning rather than create new barriers?</p><p>How can information design help learners navigate unfamiliar decisions?</p><p>How can data improve learning support without losing sight of individual needs?</p></div></section>
-<div class="return"><a href="index.html"><span aria-hidden="true">← </span>Full Portfolio</a><p>Explore my broader work across business, data and technology.</p></div>
+<section class="explore next-steps" aria-labelledby="questions"><h2 id="questions">What I'm Exploring Next</h2><div class="questions"><p>How can AI support independent and accessible learning?</p><p>How can information design help learners navigate unfamiliar educational decisions?</p><p>How can data inform educational support while respecting individual needs?</p></div></section>
+<div class="return"><a href="index.html"><span aria-hidden="true">← </span>Full Portfolio</a></div>
 </main><footer class="footer"><a href="mailto:hw3146@columbia.edu">Email</a><a href="https://linkedin.com/in/hanqing-jessica-wang">LinkedIn</a><a href="https://github.com/wang-hanqing">GitHub</a><span>© 2026 Hanqing Wang</span></footer></div><script src="assets/portfolio-navigation.js" defer></script></body></html>
