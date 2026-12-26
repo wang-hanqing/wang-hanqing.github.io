@@ -304,6 +304,13 @@
 .hw-shared-mark:is(:hover,:focus-visible) .hw-letter-w{animation:hwSharedW 2.3s ease both}
 .hw-shared-mark:is(:hover,:focus-visible) .hw-letter-hy{animation:hwSharedHY 2.3s ease both}
 }
+/* Touch-friendly one-shot replay, only when motion is allowed. */
+@media (prefers-reduced-motion:no-preference){
+.hw-shared-mark.hw-tap-active .hw-letter-h{animation:hwSharedH 2.3s cubic-bezier(.4,0,.2,1) both}
+.hw-shared-mark.hw-tap-active .hw-letter-o{animation:hwSharedO 2.3s ease both}
+.hw-shared-mark.hw-tap-active .hw-letter-w{animation:hwSharedW 2.3s ease both}
+.hw-shared-mark.hw-tap-active .hw-letter-hy{animation:hwSharedHY 2.3s ease both}
+}
 @keyframes hwSharedH{0%,5%{transform:translateX(0);opacity:1} 20%,41%{transform:translateX(-48px);opacity:1} 49%,78%{transform:translateX(-48px);opacity:0} 90%,100%{transform:translateX(0);opacity:1}}
 @keyframes hwSharedO{0%,9%{opacity:0;transform:translateX(12px)} 23%,41%{opacity:1;transform:translateX(0)} 50%,100%{opacity:0;transform:translateX(-5px)}}
 @keyframes hwSharedW{0%,5%,90%,100%{fill:currentColor} 20%,78%{fill:#AF624B}}
@@ -328,5 +335,20 @@
   phase.addEventListener('focusin',()=>{focused=i;render()});
   phase.addEventListener('focusout',e=>{if(!phase.contains(e.relatedTarget)){focused=-1;render()}});
  });
+})();
+</script><script id="hw-mobile-tap">
+(()=>{const mark=document.querySelector('.hw-shared-mark');if(!mark)return;
+const touch=window.matchMedia('(hover:none), (pointer:coarse), (max-width:680px)');
+const reduced=window.matchMedia('(prefers-reduced-motion:reduce)');
+let timer;
+function reset(){clearTimeout(timer);mark.classList.remove('hw-tap-active')}
+mark.addEventListener('click',event=>{
+if(!touch.matches||reduced.matches||window.scrollY>8||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+event.preventDefault();
+reset();
+void mark.offsetWidth;
+mark.classList.add('hw-tap-active');
+timer=setTimeout(reset,2400);
+});
 })();
 </script></body></html>
